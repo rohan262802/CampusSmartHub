@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lost & Found</title>
+    <link rel="stylesheet" href="css/lost.css">
+    <link rel="stylesheet" href="css/main.css">
+
+</head>
+
+<body>
+
+<div id="navbar"></div>
+
+<h2>Lost & Found Items</h2>
+
+<input type="text" id="search" placeholder="Search item...">
+<h3>Report Lost Item</h3>
+
+<select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="electronics">Electronics</option>
+    <option value="books">Books</option>
+    <option value="documents">Documents</option>
+    <option value="others">Others</option>
+</select>
+
+
+<input type="text" id="newItem" placeholder="Enter lost item name">
+
+<select id="newCategory">
+    <option value="electronics">Electronics</option>
+    <option value="books">Books</option>
+    <option value="documents">Documents</option>
+    <option value="others">Others</option>
+</select>
+
+<button id="addBtn">Add Item</button>
+
+
+
+<div class="items" id="itemsBox">
+    <!-- Cards will come from JS -->
+</div>
+<h3>Found Items</h3>
+<div class="items" id="foundBox"></div>
+
+
+<script src="js/navbar.js"></script>
+<script src="js/lost.js"></script>
+
+</body>
+</html>

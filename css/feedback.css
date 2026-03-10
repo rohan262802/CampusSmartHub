@@ -1,0 +1,33 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background:#f4f6f9;
+}
+
+.emoji-box{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:40px;
+}
+
+.emoji{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    width:120px;
+    cursor:pointer;
+    font-size:30px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.emoji:hover{
+    transform:scale(1.2);
+}
+
+#result{
+    margin-top:30px;
+    font-size:20px;
+    font-weight:bold;
+}
